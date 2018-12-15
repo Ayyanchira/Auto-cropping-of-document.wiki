@@ -14,7 +14,12 @@ Steps performed to find out the edges and then cropping the image:
 Below are the step by step process of how the image is manipulated:
 
 <img src = "https://github.com/Ayyanchira/Auto-cropping-of-document/blob/master/Auto_Crop_1.png"> <br> <br>
-<img src = "https://github.com/Ayyanchira/Auto-cropping-of-document/blob/master/Auto_Crop_1.png"> <br> <br>
-<img src = "https://github.com/Ayyanchira/Auto-cropping-of-document/blob/master/Auto_Crop_1.png"> <br> <br>
-<img src = "https://github.com/Ayyanchira/Auto-cropping-of-document/blob/master/Auto_Crop_1.png"> <br> <br>
-<img src = "https://github.com/Ayyanchira/Auto-cropping-of-document/blob/master/Auto_Crop_1.png"> <br> <br>
+<img src = "https://github.com/Ayyanchira/Auto-cropping-of-document/blob/master/Auto_Crop_10.png"> <br> <br>
+<img src = "https://github.com/Ayyanchira/Auto-cropping-of-document/blob/master/Auto_Crop_9.png"> <br> <br>
+<img src = "https://github.com/Ayyanchira/Auto-cropping-of-document/blob/master/Auto_Crop_8.png"> <br> <br>
+<img src = "https://github.com/Ayyanchira/Auto-cropping-of-document/blob/master/Auto_Crop_7.png"> <br> <br>
+<img src = "https://github.com/Ayyanchira/Auto-cropping-of-document/blob/master/Auto_Crop_6.png"> <br> <br>
+<img src = "https://github.com/Ayyanchira/Auto-cropping-of-document/blob/master/Auto_Crop_5.png"> <br> <br>
+<img src = "https://github.com/Ayyanchira/Auto-cropping-of-document/blob/master/Auto_Crop_4.png"> <br> <br>
+<img src = "https://github.com/Ayyanchira/Auto-cropping-of-document/blob/master/Auto_Crop_3.png"> <br> <br>
+<img src = "https://github.com/Ayyanchira/Auto-cropping-of-document/blob/master/Auto_Crop_2.png"> <br> <br>
